@@ -1,1 +1,1 @@
-Actors get any **exorbitant **amount of money for their acting.
+Actors get any **exorbitant **amount of money for their acting. they lead a luxurious lifestyle . they wear designer clothes, which cost a fortune.For common man 
