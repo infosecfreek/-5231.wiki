@@ -1,0 +1,1 @@
+Actors get any **exorbitant **amount of money for their acting.
