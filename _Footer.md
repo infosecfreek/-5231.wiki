@@ -3,3 +3,5 @@
 __fortune meaning: __
 * a large amount of money.
 * chance or luck as an arbitrary force affecting human affairs.
+
+exorbitant: unresonably high
