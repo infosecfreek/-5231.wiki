@@ -6,3 +6,6 @@ __fortune meaning: __
 
 exorbitant meaning: 
 * unresonably high
+
+ढिंढोरा पीटना : proclaim, to declare publicly, publish
+He proclaimed himself President in 1983 and was formally elected in 1986.
