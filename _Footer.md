@@ -9,3 +9,7 @@ exorbitant meaning:
 
 ढिंढोरा पीटना : proclaim, to declare publicly, publish
 He proclaimed himself President in 1983 and was formally elected in 1986.
+
+gregarious: fond of company, sociable.
+he was popular and gregarious man.
+Eelpants are gregarious (like to live in folks) animals
