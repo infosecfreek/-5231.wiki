@@ -13,3 +13,8 @@ He proclaimed himself President in 1983 and was formally elected in 1986.
 gregarious: fond of company, sociable.
 he was popular and gregarious man.
 Eelpants are gregarious (love to live in herd) animals
+
+Quantitative : (is an adjective that simply means that something can be measured by quantity rather than quality.
+Quantitative Analysis
+
+Quantify: measure, calculate.
