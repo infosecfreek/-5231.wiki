@@ -18,3 +18,7 @@ Quantitative : (is an adjective that simply means that something can be measured
 Quantitative Analysis
 
 Quantify: measure, calculate.
+
+outbreak : a sudden occurrence of something unwelcome, such as war or disease.
+"the outbreak of World War II"
+tornado outbreak: A tornado outbreak is the occurrence of multiple tornadoes spawned by the same synoptic scale weather system. The number of tornadoes required to qualify as an outbreak typically are at least six to ten.
